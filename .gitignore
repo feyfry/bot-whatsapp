@@ -1,0 +1,11 @@
+.wwebjs_auth
+node_modules
+.wwebjs_cache
+.env
+.DS_Store
+bot-combined.js
+bot-deepseek.js
+bot-gemini.js
+bot-khodam.js
+bot-sticker.js
+package2.json
